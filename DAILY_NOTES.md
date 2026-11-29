@@ -117,3 +117,10 @@
 
 ---
 
+### 📅 2026-11-29 (Sunday) — Playwright Auto-Waiting & Resilient Locators
+- **Core Concept:** Playwright performs actionability checks (visible, stable, enabled, attached) before clicking or filling. Prefer user-facing locators like page.get_by_role() and data-test attributes over fragile brittle XPath selectors.
+- **Author:** VARUN M S
+- **Status:** Verified in production & automated test pipelines.
+
+---
+
